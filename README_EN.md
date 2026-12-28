@@ -3,7 +3,7 @@
 > **Unofficial Basalt-Ada / Basalt fork with KVMem long-context support for 16 GB Ada (RTX 4080) and Muse-Glimmer 30B STQ.**
 > Based on Basalt-Ada v0.11.0-ada.1, with sm_89 operator work from Basalt-4090 and additional
 > STQ INT8 prompt, KVMem long-context, and low-VRAM image/planning changes.
-> See [FORK_NOTES.md](FORK_NOTES.md) for the delta and attribution. MIT licensed.
+> KVMem reference project: [kvmem/kvmem](https://github.com/kvmem/kvmem) (Apache-2.0). See [FORK_NOTES.md](FORK_NOTES.md) and [CREDITS.md](CREDITS.md) for the delta and attribution. MIT licensed.
 
 ---
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/basalt-ada-lockup-dark.png"><img src="assets/basalt-ada-lockup-light.png" alt="Basalt-Ada" width="460"></picture></p>
