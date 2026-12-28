@@ -1,6 +1,6 @@
-# Basalt-Ada-4080-STQ
+# Basalt-KVMem-4080-STQ
 
-> **Unofficial fork of Basalt-Ada / Basalt for 16 GB Ada (RTX 4080) and Muse-Glimmer 30B STQ.**
+> **Unofficial Basalt-Ada / Basalt fork with KVMem long-context support for 16 GB Ada (RTX 4080) and Muse-Glimmer 30B STQ.**
 > Based on Basalt-Ada v0.11.0-ada.1, with sm_89 operator work from Basalt-4090 and additional
 > STQ INT8 prompt, KVMem long-context, and low-VRAM image/planning changes.
 > See [FORK_NOTES.md](FORK_NOTES.md) for the delta and attribution. MIT licensed.
