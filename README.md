@@ -124,7 +124,11 @@ cmake --build build-sm89 -j 6
 
 ## 致谢与许可
 
-- [Basalt](https://github.com/jesdga95/basalt) — 原始项目；
-- [Basalt-Ada](https://github.com/KurrynDev13/Basalt-Ada) — Ada 分支基础；
-- [Basalt-4090](https://github.com/antoinewakim/Basalt-4090) — `sm_89` 算子参考；
-- This project is licensed under MIT. See [LICENSE](LICENSE) and [THIRD_PARTY_LICENSES](THIRD_PARTY_LICENSES)。
+本项目基于并感谢以下项目（均为 MIT 许可）：
+
+- [Basalt](https://github.com/jesdga95/basalt)（Jesús Gulfo / `jesdga95`）— 原始推理引擎项目；
+- [Basalt-Ada](https://github.com/KurrynDev13/Basalt-Ada)（KurrynDev13，`v0.11.0-ada.1`）— 直接代码基线，Ada `sm_89` 分支；
+- [Basalt-4090](https://github.com/antoinewakim/Basalt-4090)（antoinewakim，`main-4090-v0.11` / `020c38ee`）— `sm_89` window GEMM 与 prompt attention 算子参考；
+- KVMem v3.1 源码包 — 64-token 分页 KV、`--kv-pager kvmem`、远端 KV pinned RAM 与 J+2 prefill DMA 的基础实现。
+
+详细版本、用途和归属说明见 [CREDITS.md](CREDITS.md)。本项目为社区非官方分支，不代表上述项目官方。完整许可见 [LICENSE](LICENSE) 与 [THIRD_PARTY_LICENSES](THIRD_PARTY_LICENSES)。
